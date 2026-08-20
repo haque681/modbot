@@ -2,7 +2,7 @@
 // KV binding required: CONFIG
 // Secret required: TELEGRAM_BOT_TOKEN
 // Owner (super admin) Telegram ID:
-const OWNER_ID = 8276772586;
+const OWNER_ID = 7414330669;
 
 export default {
   async fetch(request, env) {
