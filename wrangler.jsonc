@@ -1,0 +1,11 @@
+{
+  "name": "modbot",
+  "main": "src/index.js",
+  "compatibility_date": "2026-08-20",
+  "kv_namespaces": [
+    {
+      "binding": "CONFIG",
+      "id": "146bee237df4457db9da5857cc876e14"
+    }
+  ]
+}
